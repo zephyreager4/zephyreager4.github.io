@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花臂小伙_纹身师的日常与故事_花臂小伙工作室</title>
+<meta name="description" content="花臂小伙是专注原创设计的纹身工作室，分享花臂小伙的创作理念、纹身故事、图案风格与预约指南，带你了解花臂小伙的真实作品与审美。">
+<meta name="keywords" content="花臂小伙,纹身师,花臂设计,纹身工作室,原创纹身">
+<meta name="author" content="花臂小伙工作室">
+<meta property="og:title" content="花臂小伙_纹身师的日常与故事_花臂小伙工作室">
+<meta property="og:description" content="花臂小伙是专注原创设计的纹身工作室，分享花臂小伙的创作理念、纹身故事、图案风格与预约指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1e4d6b;
+  --brand-2:#2e7d9a;
+  --accent:#e0703c;
+  --accent-soft:#f6dbc9;
+  --ink:#1c2430;
+  --ink-2:#4a5568;
+  --line:#d9e2e8;
+  --bg:#f2f6f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(30,77,107,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+::selection{background:var(--accent-soft);color:var(--ink);}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;
+  padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.05em;color:var(--brand);
+}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:44% 56% 58% 42%/56% 46% 54% 44%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.site-nav{display:flex;align-items:center;margin-left:auto;gap:.2rem;flex-wrap:wrap;}
+.site-nav a{
+  padding:.42rem .72rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.site-nav a:hover{background:var(--accent-soft);color:var(--brand);}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#12384f 0%,#1e4d6b 45%,#2e7d9a 100%);
+  color:#f4f9fb;
+}
+.hero::after{
+  content:"";position:absolute;right:-14vw;top:-14vw;width:52vw;height:52vw;
+  border-radius:50%;background:radial-gradient(circle,rgba(224,112,60,.42),transparent 68%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  max-width:1180px;margin:0 auto;
+  padding:clamp(2.6rem,7vw,5.4rem) 1.2rem clamp(2.4rem,6vw,4.6rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.22;margin:.2rem 0 1rem;
+  font-weight:800;letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:#ffd0a8;}
+.hero p{font-size:clamp(.98rem,1.6vw,1.08rem);color:#d8e9f1;margin:0 0 1.4rem;max-width:44ch;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);
+  padding:.28rem .8rem;border-radius:999px;font-size:.85rem;color:#eaf4f8;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:0;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(224,112,60,.34);}
+.btn-primary:hover{background:#c95f2f;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.34);
+  border:3px solid rgba(255,255,255,.22);
+}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%;}
+
+/* ---------- 通用板块 ---------- */
+section{padding:clamp(2.4rem,6vw,4.4rem) 1.2rem;}
+.wrap{max-width:1180px;margin:0 auto;}
+.sec-head{margin-bottom:1.8rem;}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:700;margin-bottom:.4rem;
+}
+.sec-head h2{
+  font-size:clamp(1.5rem,3vw,2.05rem);margin:0 0 .6rem;font-weight:800;color:var(--brand);
+  line-height:1.3;
+}
+.sec-head p{color:var(--ink-2);margin:0;max-width:62ch;}
+
+.alt-bg{background:linear-gradient(180deg,#ffffff 0%,#eaf2f6 100%);}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(30,77,107,.18);border-color:#bcd4e0;}
+.card-thumb{position:relative;overflow:hidden;}
+.card-thumb img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.card-body{padding:1.05rem 1.15rem 1.2rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin:.1rem 0 .5rem;font-size:1.08rem;color:var(--brand);line-height:1.45;}
+.card-body p{margin:0 0 .8rem;font-size:.93rem;color:var(--ink-2);}
+.meta-row{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.85rem;color:#77889a;}
+.tag{
+  display:inline-block;font-size:.78rem;padding:.16rem .62rem;border-radius:999px;
+  background:#e8f1f6;color:var(--brand);font-weight:600;
+}
+
+/* ---------- 筛选与搜索 ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;margin-left:auto;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .5rem .28rem .95rem;
+}
+.search-box input{
+  border:0;background:transparent;font-size:.92rem;color:var(--ink);width:12rem;outline:none;
+  font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--accent);color:#fff;border-radius:999px;padding:.34rem .9rem;
+  font-size:.86rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:#c95f2f;}
+.filter-note{font-size:.88rem;color:var(--ink-2);margin:-.7rem 0 1.3rem;min-height:1.4em;}
+.empty-tip{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* ---------- 品牌故事 ---------- */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.story-figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.story-figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.story-text h3{color:var(--brand);font-size:1.16rem;margin:1.1rem 0 .4rem;}
+.story-text p{color:var(--ink-2);margin:0 0 .6rem;}
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:1rem;
+  margin-top:1.6rem;
+}
+.stat{
+  background:#fff;border-radius:14px;padding:.9rem 1rem;border-left:4px solid var(--accent);
+  box-shadow:0 4px 14px rgba(30,77,107,.08);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+
+/* ---------- 时间线 ---------- */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1rem;}
+.timeline::before{
+  content:"";position:absolute;left:.38rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--brand-2),var(--accent-soft));
+}
+.timeline-item{position:relative;padding:0 0 1.4rem .4rem;}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.6rem;top:.5rem;width:.78rem;height:.78rem;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--accent-soft);
+}
+.timeline-item h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand);}
+.timeline-item p{margin:0;font-size:.93rem;color:var(--ink-2);}
+.timeline-item time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+
+/* ---------- 互动卡片 ---------- */
+.act-row{
+  display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;
+  padding-top:.6rem;border-top:1px dashed var(--line);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#f4f8fa;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.3rem .78rem;font-size:.85rem;cursor:pointer;
+  font-family:inherit;font-weight:600;transition:all .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#eaf3f8;}
+.act.liked{background:#fdeae0;border-color:#f0b797;color:#b8501f;}
+.act.saved{background:#e6f2e9;border-color:#9ecfae;color:#2b6b41;}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item.open{border-color:var(--brand-2);box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f4f8fa;}
+.faq-q .icon{
+  flex:none;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--accent-soft);color:#a8491d;
+  display:grid;place-items:center;font-size:.95rem;line-height:1;transition:transform .25s;
+}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  font-size:.94rem;color:var(--ink-2);
+}
+.faq-a-inner{padding:0 1.1rem 1.05rem;}
+
+/* ---------- 品牌标语 / CTA ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#1e4d6b,#2e7d9a 70%,#e0703c 160%);
+  color:#eef7fb;text-align:center;border-radius:24px;padding:clamp(2rem,5vw,3.2rem) 1.4rem;
+  box-shadow:0 20px 44px rgba(30,77,107,.24);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.4rem,3vw,1.9rem);margin:0 0 .7rem;}
+.cta-band p{margin:0 auto 1.5rem;max-width:56ch;color:#d5e8f2;}
+
+/* ---------- Toast & 回顶 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:110;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:100;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;display:none;place-items:center;
+  box-shadow:0 8px 22px rgba(30,77,107,.34);transition:background .2s,transform .2s;
+}
+.to-top:hover{background:var(--accent);transform:translateY(-3px);}
+.to-top.show{display:grid;}
+
+/* ---------- 页脚 ---------- */
+.site-footer{
+  background:#12324a;color:#c6dbe6;padding:clamp(2.2rem,5vw,3.2rem) 1.2rem 1.4rem;
+}
+.footer-grid{
+  max-width:1180px;margin:0 auto;display:grid;
+  grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 .7rem;letter-spacing:.04em;}
+.footer-grid p{margin:0 0 .5rem;font-size:.9rem;color:#a9c4d2;}
+.footer-grid ul{list-style:none;margin:0;padding:0;}
+.footer-grid li{margin-bottom:.45rem;font-size:.9rem;}
+.footer-grid a{color:#c6dbe6;}
+.footer-grid a:hover{color:#ffc79e;}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.84rem;color:#8fa9b8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero p{max-width:none;}
+  .story-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .site-nav{
+    display:none;width:100%;margin-left:0;flex-direction:column;align-items:stretch;
+    gap:.2rem;padding:.5rem 0 .6rem;
+  }
+  .site-nav.open{display:flex;}
+  .site-nav a{padding:.6rem .7rem;border-radius:10px;}
+  .nav-toggle{display:inline-block;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem;}
+  .hero-figure{order:-1;}
+  .hero-figure img{aspect-ratio:16/10;}
+}
+@media (max-width:480px){
+  .btn{padding:.66rem 1.15rem;font-size:.9rem;}
+  .card-body{padding:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="花臂小伙首页">
+      <span class="logo-mark" aria-hidden="true">花</span>
+      <span>花臂小伙</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#story">关于花臂小伙</a>
+      <a href="#works">原创作品</a>
+      <a href="#styles">风格解析</a>
+      <a href="#stories">纹身故事</a>
+      <a href="#notes">创作手记</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">预约咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-tags">
+          <span>原创手稿</span><span>一对一定制</span><span>卫生规范</span><span>花臂设计</span>
+        </div>
+        <h1 id="hero-title">花臂小伙：<em>把故事刻进皮肤</em>的原创纹身工作室</h1>
+        <p>花臂小伙是一间以原创设计为核心的纹身工作室，专注花臂、半臂与整条手臂的定制方案。从第一张草图到最终上色，每一笔都围绕真实的经历与审美展开，让图案成为长期陪伴的视觉记忆。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#works">查看花臂小伙作品</a>
+          <a class="btn btn-ghost" href="#contact">预约面谈时间</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0;">
+        <img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?auto=format&fit=crop&w=900&q=70" alt="花臂小伙纹身师正在为顾客绘制手臂纹身作品" width="900" height="1125" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story" class="alt-bg" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2 id="story-title">花臂小伙是谁：一间把设计放在前面的纹身工作室</h2>
+        <p>花臂小伙从一间不足二十平方米的小房间起步，如今已成长为拥有独立手稿库、风格稳定的原创纹身工作室。我们坚持一个朴素的判断：纹身是长期可见的，所以设计必须经得起时间。</p>
+      </div>
+      <div class="story-grid">
+        <figure class="story-figure" style="margin:0;">
+          <img src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?auto=format&fit=crop&w=900&q=70" alt="花臂小伙工作室内部环境与纹身设计手稿墙" width="900" height="720" loading="lazy">
+        </figure>
+        <div class="story-text">
+          <h3>从个人爱好到稳定风格</h3>
+          <p>花臂小伙的起点很普通：一本素描本、几支笔，以及对肢体线条的长期观察。我们发现，真正打动人的花臂设计，往往不是最复杂的图，而是与手臂肌肉走向、日常穿着、个人气质彼此妥协后留下的那一版。</p>
+          <h3>设计先行的工作方式</h3>
+          <p>在花臂小伙，顾客先聊故事，再看方案。我们会根据用途、位置、可接受的重色程度，给出两到三版构图思路，再逐步细化阴影与留白。花臂小伙拒绝把网络图片直接搬到皮肤上，也拒绝用复杂堆砌掩盖结构缺失。</p>
+          <h3>卫生与流程同样重要</h3>
+          <p>花臂小伙执行一次性耗材、器械独立封装、操作区每日消毒的标准流程。纹身前后的注意事项会以纸面清单交付，减少沟通误差，也让第一次做花臂的顾客更安心。</p>
+          <div class="stats">
+            <div class="stat"><b>9 年</b><span>花臂小伙从业时长</span></div>
+            <div class="stat"><b>1200+</b><span>累计完成纹身作品</span></div>
+            <div class="stat"><b>86%</b><span>老顾客推荐与复购</span></div>
+            <div class="stat"><b>3 天</b><span>平均方案沟通周期</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Portfolio</span>
+        <h2 id="works-title">花臂小伙原创作品：从半臂到整臂的完整方案</h2>
+        <p>以下作品均由花臂小伙独立构图完成，覆盖黑白写实、线描植物、几何构成与东方元素等方向。点击标签筛选，或用搜索框查找你关心的风格。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品风格筛选">
+        <button class="chip active" data-filter="all">全部作品</button>
+        <button class="chip" data-filter="line">线描植物</button>
+        <button class="chip" data-filter="real">黑白写实</button>
+        <button class="chip" data-filter="geo">几何构成</button>
+        <button class="chip" data-filter="orient">东方元素</button>
+        <div class="search-box">
+          <input type="search" id="workSearch" placeholder="搜索风格 / 部位" aria-label="搜索花臂小伙作品">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="workGrid">
+
+        <article class="card" data-cat="line" data-key="线描 植物 小臂 花臂 单色">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1590246814883-57c511e76523?auto=format&fit=crop&w=800&q=70" alt="花臂小伙线描植物主题小臂纹身作品实拍" width="800" height="550" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">线描植物</span>
+            <h3>小臂线描植物：留白里生长的呼吸感</h3>
+            <p>以细线勾勒枝叶走向，沿小臂肌肉排列。花臂小伙在这版方案里压缩了色块面积，让图案在夏天短袖下依然轻盈。</p>
+            <div class="meta-row">
+              <span>2026 年 10 月</span>
+              <button class="act like" type="button" aria-label="点赞这篇作品">♥ <span class="count">28</span></button>
+              <button class="act save" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="real" data-key="黑白 写实 半臂 肖像 花臂">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&w=800&q=70" alt="花臂小伙黑白写实风格半臂纹身作品细节" width="800" height="550" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">黑白写实</span>
+            <h3>半臂黑白写实：光影层次的分区处理</h3>
+            <p>花臂小伙把上臂分成明暗三段，关节处留出过渡，避免后期晕色。灰阶过渡依靠细密打点完成，近看更有质感。</p>
+            <div class="meta-row">
+              <span>2026 年 9 月</span>
+              <button class="act like" type="button" aria-label="点赞这篇作品">♥ <span class="count">41</span></button>
+              <button class="act save" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="geo" data-key="几何 构成 整臂 花臂 结构">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1542728928-1413d1894ed1?auto=format&fit=crop&w=800&q=70" alt="花臂小伙几何构成风格整臂纹身设计图" width="800" height="550" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">几何构成</span>
+            <h3>整臂几何构成：让结构跟着手臂走</h3>
+            <p>三角形与圆弧交替排布，沿三角肌到腕部逐渐收窄。花臂小伙为这版方案设计了三套备选比例，最终选了最贴近骨骼线条的一版。</p>
+            <div class="meta-row">
+              <span>2026 年 8 月</span>
+              <button class="act like" type="button" aria-label="点赞这篇作品">♥ <span class="count">33</span></button>
+              <button class="act save" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="orient" data-key="东方 元素 云纹 整臂 花臂">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1605647540924-852290f6b0d5?auto=format&fit=crop&w=800&q=70" alt="花臂小伙东方元素云纹主题手臂纹身" width="800" height="550" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">东方元素</span>
+            <h3>东方元素整臂：云纹与留白的节奏</h3>
+            <p>云纹层叠而不拥挤，花臂小伙用大面积留白控制节奏，让传统图案在当代语境里保持克制。适合偏爱厚重线条的顾客。</p>
+            <div class="meta-row">
+              <span>2026 年 7 月</span>
+              <button class="act like" type="button" aria-label="点赞这篇作品">♥ <span class="count">52</span></button>
+              <button class="act save" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="line" data-key="线描 山形 半臂 花臂 简约">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?auto=format&fit=crop&w=800&q=70" alt="花臂小伙简约线描山形半臂纹身作品" width="800" height="550" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">线描植物</span>
+            <h3>简约山形半臂：给第一次做纹身的人</h3>
+            <p>线条细、面积小、可修余地大，是花臂小伙最常推荐给新手的方案。图案从肩部向下收束，穿衬衫也不会显得突兀。</p>
+            <div class="meta-row">
+              <span>2026 年 6 月</span>
+              <button class="act like" type="button" aria-label="点赞这篇作品">♥ <span class="count">19</span></button>
+              <button class="act save" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="real" data-key="写实 花臂 上臂 人物 灰阶">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?auto=format&fit=crop&w=800&q=70" alt="花臂小伙灰阶写实上臂纹身过程记录" width="800" height="550" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="tag">黑白写实</span>
+            <h3>上臂灰阶人物：把记忆留在最显眼处</h3>
+            <p>顾客带来一张二十年前的旧照片，花臂小伙重新调整了明暗关系，保留了眼神与轮廓，让细节在小臂抬起时仍然清晰。</p>
+            <div class="meta-row">
+              <span>2026 年 5 月</span>
+              <button class="act like" type="button" aria-label="点赞这篇作品">♥ <span class="count">37</span></button>
+              <button class="act save" type="button" aria-label="收藏这篇作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的花臂小伙作品，换个关键词试试，例如「线描」「半臂」「几何」。</p>
+    </div>
+  </section>
+
+  <!-- 风格解析 -->
+  <section id="styles" class="alt-bg" aria-labelledby="styles-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Styles</span>
+        <h2 id="styles-title">花臂小伙的风格解析：先选方向，再谈细节</h2>
+        <p>很多顾客一进门就说想要“好看的花臂”，但好看是结果，方向才是前提。花臂小伙把常见选择拆成四个维度，帮助你在面谈前先想清楚自己要什么。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card" style="padding:0;">
+          <div class="card-body">
+            <span class="tag">构图</span>
+            <h3>整臂、半臂与局部：面积决定表达方式</h3>
+            <p>整臂适合有明确叙事主线的方案，半臂更容易在短袖与长袖之间自由切换，局部则适合第一次尝试。花臂小伙会先确认你的日常穿着习惯与工作环境，再决定图案的边界。</p>
+            <div class="act-row">
+              <button class="act like" type="button" aria-label="点赞风格解析">♥ <span class="count">16</span></button>
+              <button class="act copy" type="button" data-copy="花臂小伙风格解析：整臂、半臂与局部，面积决定表达方式">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" style="padding:0;">
+          <div class="card-body">
+            <span class="tag">色阶</span>
+            <h3>黑白与彩色：不是难度差别，是气质差别</h3>
+            <p>黑白写实更依赖明暗控制与皮肤底色，彩色更考验配色与后期补色。花臂小伙通常建议第一次做花臂的顾客从低饱和度配色入手，让图案在几年后依然耐看。</p>
+            <div class="act-row">
+              <button class="act like" type="button" aria-label="点赞风格解析">♥ <span class="count">22</span></button>
+              <button class="act copy" type="button" data-copy="花臂小伙风格解析：黑白与彩色，是气质差别">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" style="padding:0;">
+          <div class="card-body">
+            <span class="tag">线条</span>
+            <h3>粗细与留白：决定图案的呼吸感</h3>
+            <p>粗线条带来结构感，细线条带来轻盈感，留白则负责让图案不被填满。花臂小伙在构图中通常保留至少三分之一的空白区域，避免远看变成一团。</p>
+            <div class="act-row">
+              <button class="act like" type="button" aria-label="点赞风格解析">♥ <span class="count">14</span></button>
+              <button class="act copy" type="button" data-copy="花臂小伙风格解析：粗细与留白决定图案呼吸感">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" style="padding:0;">
+          <div class="card-body">
+            <span class="tag">叙事</span>
+            <h3>故事与符号：让图案有专属性</h3>
+            <p>花臂小伙会把顾客提供的日期、地名、物件转成视觉符号，而不是直接写字。这样图案既保留私人意义，也具备独立的审美结构。</p>
+            <div class="act-row">
+              <button class="act like" type="button" aria-label="点赞风格解析">♥ <span class="count">26</span></button>
+              <button class="act copy" type="button" data-copy="花臂小伙风格解析：故事与符号让图案更有专属性">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 纹身故事 -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Stories</span>
+        <h2 id="stories-title">花臂小伙的顾客故事：每一处图案都有来处</h2>
+        <p>花臂小伙记录了很多顾客的纹身理由。它们不宏大，却真实：一次搬家、一段关系、一个重新开始的决定。以下三段经历经顾客同意后整理发布。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?auto=format&fit=crop&w=800&q=70" alt="花臂小伙顾客半臂纹身完成后的手臂特写" width="800" height="550" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>“我想让手臂记住那一年”</h3>
+            <p>35 岁的陈先生在最忙的一年结束后走进花臂小伙，要求把一段山路画成花臂。他说那段路是每天通勤的必经之处，也是压力最大的地方。花臂小伙把山路折成三段，分别对应低谷、转弯与上坡，完成了这版半臂设计。</p>
+            <div class="meta-row">
+              <button class="act like" type="button" aria-label="点赞这个纹身故事">♥ <span class="count">45</span></button>
+              <button class="act save" type="button" aria-label="收藏这个纹身故事">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1590246814883-57c511e76523?auto=format&fit=crop&w=800&q=70" alt="花臂小伙工作室中正在进行的植物线描纹身设计过程" width="800" height="550" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>“不想太满，留点空间给我自己”</h3>
+            <p>设计师小严偏爱克制，花臂小伙为她保留了小臂内侧的大块留白，只在外侧做了细线植物。她说这样的花臂在工作场合不显眼，但抬手时能看见属于自己的细节，这正是她想要的状态。</p>
+            <div class="meta-row">
+              <button class="act like" type="button" aria-label="点赞这个纹身故事">♥ <span class="count">31</span></button>
+              <button class="act save" type="button" aria-label="收藏这个纹身故事">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&w=800&q=70" alt="花臂小伙子整臂几何纹身设计与皮肤贴合效果" width="800" height="550" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>“第二次来，想把整条手臂做完”</h3>
+            <p>小林第一次做的是锁骨小图，两年后回到花臂小伙，希望把整臂补齐。花臂小伙重新调整了原有图案的位置关系，用几何元素把新旧两部分连成整体，避免出现明显的拼接断层。</p>
+            <div class="meta-row">
+              <button class="act like" type="button" aria-label="点赞这个纹身故事">♥ <span class="count">38</span></button>
+              <button class="act save" type="button" aria-label="收藏这个纹身故事">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作手记 -->
+  <section id="notes" class="alt-bg" aria-labelledby="notes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Journal</span>
+        <h2 id="notes-title">花臂小伙创作手记：从草图到皮肤的四个步骤</h2>
+        <p>花臂小伙把每次工作拆成可复用的流程。流程稳定，细节才有空间被认真打磨。下面是一个完整花臂项目的常见推进节奏。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time>阶段一 · 沟通</time>
+          <h3>先听故事，再谈图案</h3>
+          <p>花臂小伙会花三十到六十分钟了解你的经历、偏好、可接受的颜色与恢复期安排。这一步不做结论，只负责收集足够准确的信息。</p>
+        </div>
+        <div class="timeline-item">
+          <time>阶段二 · 构图</time>
+          <h3>手绘草图与比例确认</h3>
+          <p>花臂小伙根据手臂围度制作等比草图，并给出两到三版构图备选。比例确认是这一步的核心，位置偏差会在这一步被纠正。</p>
+        </div>
+        <div class="timeline-item">
+          <time>阶段三 · 转印</time>
+          <h3>贴身转印与动态测试</h3>
+          <p>转印完成后需要做抬臂、屈肘、自然下垂三个动作测试，确认图案随肌肉变化时仍保持协调。花臂小伙会在此阶段微调边缘留白。</p>
+        </div>
+        <div class="timeline-item">
+          <time>阶段四 · 施作与养护</time>
+          <h3>分区施作与恢复跟踪</h3>
+          <p>大面积花臂通常分两到三次完成，每次施作后花臂小伙会记录恢复情况，并提醒补水与防晒的注意事项，减少色差与晕色风险。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">花臂小伙常见问题</h2>
+        <p>关于预约、疼痛、恢复与价格的疑问，花臂小伙整理如下，点击问题展开详细回答。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">花臂小伙需要提前多久预约？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">花臂小伙采用预约制，常规半臂项目建议提前两到四周沟通，整臂项目建议预留一个月以上。旺季与节假日前后档期较紧，建议先通过页面下方入口留下需求，我们会按顺序回复。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">做花臂一般要分几次完成？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">取决于面积与细节密度。花臂小伙通常将整臂拆成两到三次，每次间隔三到六周，等皮肤完成初步恢复再进行下一区域，这样能保证线条稳定、色阶均匀。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次做纹身，直接选花臂会不会太冒险？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">花臂小伙一般建议先从小面积局部开始，确认自己对疼痛、恢复与日常暴露程度都能接受，再逐步扩展。我们也会提供渐进式方案，让新旧图案能够自然衔接。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">图案会随时间明显变模糊吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">线条会随皮肤代谢略微变软，但通过合理的线宽、留白与防晒养护，花臂小伙的大部分作品在数年后仍能保持清晰轮廓。我们建议恢复期后定期回店检查，必要时做局部补色。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">价格是怎么计算的？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">花臂小伙按图案复杂度、面积与预计工时综合报价，面谈后会给出明确的费用区间与分期安排。设计稿件在确认环节可调整，正式转印后按工时结算。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">纹身前有哪些注意事项？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">施作前保持充足睡眠、避免饮酒，穿着方便露出施作部位的衣物。花臂小伙会在预约确认后发送一份完整清单，包含饮食、皮肤状态与用药提醒。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="contact-title">来花臂小伙，把你的故事画出来</h2>
+        <p>不论你只是有一点模糊的想法，还是已经准备好详细的草图，花臂小伙都欢迎你带上问题来聊一聊。先确认方向，再决定图案，剩下的交给我们。</p>
+        <div class="btn-row" style="justify-content:center;">
+          <button class="btn btn-primary" id="shareBtn" type="button">分享花臂小伙主页</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h3>花臂小伙工作室</h3>
+      <p>原创花臂设计与定制纹身，专注手臂图案的完整表达。花臂小伙相信，好的图案会陪人走过很多年。</p>
+      <p>花臂小伙 · 原创纹身与花臂设计</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#story">关于花臂小伙</a></li>
+        <li><a href="#works">花臂小伙作品</a></li>
+        <li><a href="#styles">风格解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与预约</h3>
+      <ul>
+        <li>预约邮箱：hello@huabixiaohuo.example</li>
+        <li>工作时间：周二至周日 11:00–20:00</li>
+        <li>面谈方式：到店沟通 / 线上方案确认</li>
+        <li>建议提前两至四周预约</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 花臂小伙工作室 · 花臂小伙保留所有权利</span>
+    <span>本站内容为花臂小伙原创整理</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"花臂小伙",
+  "description":"花臂小伙是一间专注原创花臂、半臂与整臂定制的纹身工作室，提供设计沟通、构图确认与纹身施作服务。",
+  "image":"https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?auto=format&fit=crop&w=900&q=70",
+  "url":"https://huabixiaohuo.example/",
+  "telephone":"+86-000-0000000",
+  "email":"hello@huabixiaohuo.example",
+  "priceRange":"$$",
+  "openingHours":"Tu-Su 11:00-20:00",
+  "keywords":"花臂小伙,花臂设计,纹身工作室,原创纹身",
+  "address":{
+    "@type":"PostalAddress",
+    "addressCountry":"CN",
+    "addressLocality":"杭州"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      }else{
+        likeBtn.classList.add('liked');
+        countEl.textContent = n + 1;
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已收藏这篇内容');
+      }
+      return;
+    }
+  });
+
+  /* 复制链接 */
+  function copyText(text, tip){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(tip);
+      }).catch(function(){ fallbackCopy(text, tip); });
+    }else{
+      fallbackCopy(text, tip);
+    }
+  }
+  function fallbackCopy(text, tip){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(tip); }
+    catch(err){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+  document.addEventListener('click', function(e){
+    var cp = e.target.closest('.copy');
+    if(cp){
+      copyText(cp.getAttribute('data-copy'), '内容已复制到剪贴板');
+    }
+  });
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    copyText(window.location.href, '页面链接已复制');
+  });
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title:'花臂小伙_纹身师的日常与故事',
+        text:'花臂小伙原创纹身与花臂设计工作室',
+        url: window.location.href
+      }).catch(function(){ showToast('已取消分享'); });
+    }else{
+      copyText(window.location.href, '链接已复制，快去分享给朋友吧');
+    }
+  });
+
+  /* 作品筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('workSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = (!kw) || (key.toLowerCase().indexOf(kw) !== -1);
+      var show = okCat && okKw;
+      card.style.display = show ? 'flex' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    var label = currentFilter === 'all' ? '全部' : document.querySelector('.chip[data-filter="' + currentFilter + '"]').textContent;
+    filterNote.textContent = '当前筛选：' + label + (kw ? ' · 关键词「' + kw + '」' : '') + '，共显示 ' + visible + ' 件花臂小伙作品。';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ applyFilter(); }
+  });
+  applyFilter();
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
